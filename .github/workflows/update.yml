@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-prices
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -19,12 +23,24 @@ jobs:
 
       - name: Commit if changed
         run: |
+          set -euo pipefail
           git config user.name  "novai-prices-bot"
           git config user.email "support@aiapi-pro.com"
-          if git diff --quiet; then
+
+          # porcelain catches untracked and modified files alike; plain
+          # `git diff --quiet` only sees tracked files, which silently
+          # no-ops when the renderer creates a new file.
+          if [ -z "$(git status --porcelain)" ]; then
             echo "no changes"
             exit 0
           fi
-          git add README.md data/prices.json
+          echo "--- changes ---"
+          git status --porcelain
+
+          git add -A
           git commit -m "chore: refresh prices ($(date -u +%Y-%m-%d))"
-          git push
+
+          # rebase before push so a concurrent commit on main does not fail the
+          # job; the generated files are the only thing this job owns.
+          git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
