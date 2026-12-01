@@ -50,7 +50,7 @@ Maintained by the NovAI team as a public, auto-updating reference. Prices are pu
 
 _Auto-generated from the live feed at <https://aiapi-pro.com/china-ai-leaderboard.json> — do not edit by hand._
 
-**Generated:** 2026-11-29 12:00 UTC  
+**Generated:** 2026-12-01 19:00 UTC  
 **Platform fee:** 0% (multiplier 1.0)  
 **Free models:** CogVideoX-Flash, CogView3-Flash, GLM-4.1V-Thinking-Flash, GLM-4.6V-Flash, GLM-4.7-Flash  
 **Signup credit:** $2  
@@ -63,23 +63,32 @@ _Auto-generated from the live feed at <https://aiapi-pro.com/china-ai-leaderboar
 | [GLM-4.6V-Flash](https://aiapi-pro.com/models/glm-4.6v-flash.html) | Zhipu AI | free | Free |
 | [GLM-4.7-Flash](https://aiapi-pro.com/models/glm-4.7-flash.html) | Zhipu AI | free | Free |
 
-### Chat / LLM — per 1M tokens (53 models)
+### Chat / LLM — per 1M tokens (4 models)
 
 | Model | Provider | Price | Unit |
 |---|---|---|---|
-| [Hy4 Flash](https://aiapi-pro.com/models/hy4-flash.html) | Tencent Hunyuan | $0.0350 | per 1M tokens |
-| [Hunyuan MT2 Lite](https://aiapi-pro.com/models/hy-mt2-lite.html) | Tencent | $0.0430 | per 1M tokens |
-| [Hunyuan MT2 Plus](https://aiapi-pro.com/models/hy-mt2-plus.html) | Tencent | $0.0720 | per 1M tokens |
-| [Doubao-Seed-2.0-Lite](https://aiapi-pro.com/models/doubao-seed-2.0-lite.html) | ByteDance | $0.0750 | per 1M tokens |
-| [DeepSeek-V4-Flash](https://aiapi-pro.com/models/deepseek-v4-flash.html) | DeepSeek | $0.0800 | per 1M tokens |
-| [GLM-5.3-Flash](https://aiapi-pro.com/models/glm-5.3-flash.html) | Zhipu AI | $0.0800 | per 1M tokens |
-| [Mimo v2.6 Flash API](https://aiapi-pro.com/models/mimo-v2.6-flash.html) | NovAI | $0.1000 | per 1M tokens |
-| [GLM-5.3-FlashX API](https://aiapi-pro.com/models/glm-5.3-flashx.html) | NovAI | $0.1200 | per 1M tokens |
 | [MiniMax Text-01 API](https://aiapi-pro.com/models/minimax-text-01.html) | MiniMax | $0.1400 | per 1M tokens |
-| [Doubao Seed 2.1 Turbo](https://aiapi-pro.com/models/doubao-seed-2.1-turbo.html) | ByteDance (Volcengine) | $0.1500 | per 1M tokens |
-| [MiniMax-M3.1-Flash](https://aiapi-pro.com/models/minimax-m3.1-flash.html) | MiniMax | $0.1500 | per 1M tokens |
-| [Qwen3 Coder Flash](https://aiapi-pro.com/models/qwen3-coder-flash.html) | Alibaba Cloud | $0.1500 | per 1M tokens |
-| … | | | _+41 more in the JSON feed_ |
+| [Qwen-Plus API](https://aiapi-pro.com/models/qwen-plus.html) | Alibaba Cloud | $0.1850 | per 1M tokens |
+| [GLM-4.6V API](https://aiapi-pro.com/models/glm-4.6v.html) | Zhipu AI | $0.3000 | per 1M tokens |
+| [GLM-5V-Turbo API](https://aiapi-pro.com/models/glm-5v-turbo.html) | Zhipu AI | $1.100 | per 1M tokens |
+
+### Chat / LLM — see model page (49 models)
+
+| Model | Provider | Price | Unit |
+|---|---|---|---|
+| [Hy4 Flash](https://aiapi-pro.com/models/hy4-flash.html) | Tencent Hunyuan | $0.0350 | see model page |
+| [Hunyuan MT2 Lite](https://aiapi-pro.com/models/hy-mt2-lite.html) | Tencent | $0.0430 | see model page |
+| [Hunyuan MT2 Plus](https://aiapi-pro.com/models/hy-mt2-plus.html) | Tencent | $0.0720 | see model page |
+| [Doubao-Seed-2.0-Lite](https://aiapi-pro.com/models/doubao-seed-2.0-lite.html) | ByteDance | $0.0750 | see model page |
+| [DeepSeek-V4-Flash](https://aiapi-pro.com/models/deepseek-v4-flash.html) | DeepSeek | $0.0800 | see model page |
+| [GLM-5.3-Flash](https://aiapi-pro.com/models/glm-5.3-flash.html) | Zhipu AI | $0.0800 | see model page |
+| [Mimo v2.6 Flash API](https://aiapi-pro.com/models/mimo-v2.6-flash.html) | NovAI | $0.1000 | see model page |
+| [GLM-5.3-FlashX API](https://aiapi-pro.com/models/glm-5.3-flashx.html) | NovAI | $0.1200 | see model page |
+| [Doubao Seed 2.1 Turbo](https://aiapi-pro.com/models/doubao-seed-2.1-turbo.html) | ByteDance (Volcengine) | $0.1500 | see model page |
+| [MiniMax-M3.1-Flash](https://aiapi-pro.com/models/minimax-m3.1-flash.html) | MiniMax | $0.1500 | see model page |
+| [Qwen3 Coder Flash](https://aiapi-pro.com/models/qwen3-coder-flash.html) | Alibaba Cloud | $0.1500 | see model page |
+| [Qwen3 Omni Flash](https://aiapi-pro.com/models/qwen3-omni-flash.html) | Alibaba Cloud | $0.1500 | see model page |
+| … | | | _+37 more in the JSON feed_ |
 
 ### Image — Free (1 models)
 
@@ -87,23 +96,28 @@ _Auto-generated from the live feed at <https://aiapi-pro.com/china-ai-leaderboar
 |---|---|---|---|
 | [CogView3-Flash](https://aiapi-pro.com/models/cogview-3-flash.html) | Zhipu AI | free | Free |
 
-### Image — per image (13 models)
+### Image — per 1M tokens (9 models)
 
 | Model | Provider | Price | Unit |
 |---|---|---|---|
-| [MiniMax H3 Image](https://aiapi-pro.com/models/minimax-image-h3.html) | MiniMax | $0.0204 | per image |
+| [MiniMax H3 Image](https://aiapi-pro.com/models/minimax-image-h3.html) | MiniMax | $0.0204 | per 1M tokens |
+| [WAND Vega Image Lite](https://aiapi-pro.com/models/wand-vega-image-lite.html) | Tencent (WAND Vega) | $0.0250 | per 1M tokens |
+| [Vidu Image Q2](https://aiapi-pro.com/models/vidu-image-q2.html) | Vidu (Shengshu) | $0.0290 | per 1M tokens |
+| [Hunyuan Image 3.0](https://aiapi-pro.com/models/hy-image-v3.html) | Tencent (Hunyuan) | $0.0310 | per 1M tokens |
+| [Seedream v5.0 Lite (TokenHub)](https://aiapi-pro.com/models/seedream-image-v5.0-lite.html) | ByteDance (Seedream) | $0.0340 | per 1M tokens |
+| [MiniMax H3 Image HighSpeed](https://aiapi-pro.com/models/minimax-image-h3-highspeed.html) | MiniMax | $0.0364 | per 1M tokens |
+| [Seedream v5.0 Pro (TokenHub)](https://aiapi-pro.com/models/seedream-image-v5.0-pro.html) | ByteDance (Seedream) | $0.0460 | per 1M tokens |
+| [WAND Vega Image Flash](https://aiapi-pro.com/models/wand-vega-image-flash.html) | Tencent (WAND Vega) | $0.0690 | per 1M tokens |
+| [WAND Vega Image Pro](https://aiapi-pro.com/models/wand-vega-image-pro.html) | Tencent (WAND Vega) | $0.1460 | per 1M tokens |
+
+### Image — per image (4 models)
+
+| Model | Provider | Price | Unit |
+|---|---|---|---|
 | [Wan 2.2 T2I Flash](https://aiapi-pro.com/models/wan2.2-t2i-flash.html) | Alibaba Cloud | $0.0215 | per image |
-| [WAND Vega Image Lite](https://aiapi-pro.com/models/wand-vega-image-lite.html) | Tencent (WAND Vega) | $0.0250 | per image |
 | [Seedream 5.0](https://aiapi-pro.com/models/doubao-seedream-5.0.html) | ByteDance | $0.0270 | per image |
-| [Vidu Image Q2](https://aiapi-pro.com/models/vidu-image-q2.html) | Vidu (Shengshu) | $0.0290 | per image |
 | [Wan 2.5 T2I Preview](https://aiapi-pro.com/models/wan2.5-t2i-preview.html) | Alibaba Cloud | $0.0308 | per image |
-| [Hunyuan Image 3.0](https://aiapi-pro.com/models/hy-image-v3.html) | Tencent (Hunyuan) | $0.0310 | per image |
 | [Seedream 5.0 Pro](https://aiapi-pro.com/models/doubao-seedream-5.0-pro.html) | ByteDance | $0.0340 | per image |
-| [Seedream v5.0 Lite (TokenHub)](https://aiapi-pro.com/models/seedream-image-v5.0-lite.html) | ByteDance (Seedream) | $0.0340 | per image |
-| [MiniMax H3 Image HighSpeed](https://aiapi-pro.com/models/minimax-image-h3-highspeed.html) | MiniMax | $0.0364 | per image |
-| [Seedream v5.0 Pro (TokenHub)](https://aiapi-pro.com/models/seedream-image-v5.0-pro.html) | ByteDance (Seedream) | $0.0460 | per image |
-| [WAND Vega Image Flash](https://aiapi-pro.com/models/wand-vega-image-flash.html) | Tencent (WAND Vega) | $0.0690 | per image |
-| … | | | _+1 more in the JSON feed_ |
 
 ### Video — Free (1 models)
 
