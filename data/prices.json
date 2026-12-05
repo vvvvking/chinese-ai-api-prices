@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03 19:00 UTC",
+ "generated_at": "2026-12-04 19:00 UTC",
  "source": "https://aiapi-pro.com/models/ (Product JSON-LD); live IDs from /v1/models",
  "price_source": "Product.offers.price",
  "display_source": "NovAI current billing configuration",
@@ -23,7 +23,7 @@
   "per image": 4,
   "per generation": 9,
   "per second": 3,
-  "see model page": 49
+  "see model page": 52
  },
  "categories": [
   {
@@ -3151,6 +3151,42 @@
      "normalized_unit": "per 1M tokens (input/output)"
     },
     {
+     "id": "minimax-m4",
+     "name": "MiniMax-M4",
+     "provider": "MiniMax",
+     "price_usd": 0.77,
+     "unit": "see model page",
+     "unit_source": "offers.description",
+     "price_note": "input tokens ÷ 1,000,000 × $0.77 + output tokens ÷ 1,000,000 × $3.08. Final charge is based on actual input and output tokens.",
+     "category": "Chat / LLM",
+     "url": "https://aiapi-pro.com/models/minimax-m4.html",
+     "multiplier": 1.0,
+     "platform_markup_pct": 0,
+     "display_source": "NovAI current billing configuration",
+     "reference_usage": [],
+     "cost_examples": [
+      {
+       "label": "1M input + 1M output tokens",
+       "estimated_cost_usd": 3.85,
+       "formula": "1,000,000 ÷ 1,000,000 × $0.77 + 1,000,000 ÷ 1,000,000 × $3.08"
+      }
+     ],
+     "cache_price": null,
+     "cache_supported": false,
+     "billing_type": "per_1m_tokens_io",
+     "billing_price_usd": 0.77,
+     "billing_price_display": "$0.77 input / $3.08 output",
+     "billing_unit": "per 1M tokens (input/output)",
+     "billing_formula": "input tokens ÷ 1,000,000 × $0.77 + output tokens ÷ 1,000,000 × $3.08",
+     "price_per_1m_input": 0.77,
+     "price_per_1m_output": 3.08,
+     "estimate_note": "Final charge is based on actual input and output tokens.",
+     "estimator": {
+      "kind": "none"
+     },
+     "normalized_unit": "per 1M tokens (input/output)"
+    },
+    {
      "id": "hy4-preview",
      "name": "Hunyuan Hy4 Preview",
      "provider": "Tencent",
@@ -3468,6 +3504,78 @@
      "billing_formula": "input tokens ÷ 1,000,000 × $1.25 + output tokens ÷ 1,000,000 × $4",
      "price_per_1m_input": 1.25,
      "price_per_1m_output": 4.0,
+     "estimate_note": "Final charge is based on actual input and output tokens.",
+     "estimator": {
+      "kind": "none"
+     },
+     "normalized_unit": "per 1M tokens (input/output)"
+    },
+    {
+     "id": "glm-5.4",
+     "name": "GLM-5.4",
+     "provider": "Zhipu AI",
+     "price_usd": 1.25,
+     "unit": "see model page",
+     "unit_source": "offers.description",
+     "price_note": "input tokens ÷ 1,000,000 × $1.25 + output tokens ÷ 1,000,000 × $4. Final charge is based on actual input and output tokens.",
+     "category": "Chat / LLM",
+     "url": "https://aiapi-pro.com/models/glm-5.4.html",
+     "multiplier": 1.0,
+     "platform_markup_pct": 0,
+     "display_source": "NovAI current billing configuration",
+     "reference_usage": [],
+     "cost_examples": [
+      {
+       "label": "1M input + 1M output tokens",
+       "estimated_cost_usd": 5.25,
+       "formula": "1,000,000 ÷ 1,000,000 × $1.25 + 1,000,000 ÷ 1,000,000 × $4"
+      }
+     ],
+     "cache_price": null,
+     "cache_supported": false,
+     "billing_type": "per_1m_tokens_io",
+     "billing_price_usd": 1.25,
+     "billing_price_display": "$1.25 input / $4 output",
+     "billing_unit": "per 1M tokens (input/output)",
+     "billing_formula": "input tokens ÷ 1,000,000 × $1.25 + output tokens ÷ 1,000,000 × $4",
+     "price_per_1m_input": 1.25,
+     "price_per_1m_output": 4.0,
+     "estimate_note": "Final charge is based on actual input and output tokens.",
+     "estimator": {
+      "kind": "none"
+     },
+     "normalized_unit": "per 1M tokens (input/output)"
+    },
+    {
+     "id": "qwen4-max",
+     "name": "Qwen4-Max",
+     "provider": "Alibaba",
+     "price_usd": 1.425,
+     "unit": "see model page",
+     "unit_source": "offers.description",
+     "price_note": "input tokens ÷ 1,000,000 × $1.425 + output tokens ÷ 1,000,000 × $4.275. Final charge is based on actual input and output tokens.",
+     "category": "Chat / LLM",
+     "url": "https://aiapi-pro.com/models/qwen4-max.html",
+     "multiplier": 1.0,
+     "platform_markup_pct": 0,
+     "display_source": "NovAI current billing configuration",
+     "reference_usage": [],
+     "cost_examples": [
+      {
+       "label": "1M input + 1M output tokens",
+       "estimated_cost_usd": 5.7,
+       "formula": "1,000,000 ÷ 1,000,000 × $1.425 + 1,000,000 ÷ 1,000,000 × $4.275"
+      }
+     ],
+     "cache_price": null,
+     "cache_supported": false,
+     "billing_type": "per_1m_tokens_io",
+     "billing_price_usd": 1.425,
+     "billing_price_display": "$1.425 input / $4.275 output",
+     "billing_unit": "per 1M tokens (input/output)",
+     "billing_formula": "input tokens ÷ 1,000,000 × $1.425 + output tokens ÷ 1,000,000 × $4.275",
+     "price_per_1m_input": 1.425,
+     "price_per_1m_output": 4.275,
      "estimate_note": "Final charge is based on actual input and output tokens.",
      "estimator": {
       "kind": "none"
@@ -5158,6 +5266,42 @@
        "normalized_unit": "per 1M tokens (input/output)"
       },
       {
+       "id": "minimax-m4",
+       "name": "MiniMax-M4",
+       "provider": "MiniMax",
+       "price_usd": 0.77,
+       "unit": "see model page",
+       "unit_source": "offers.description",
+       "price_note": "input tokens ÷ 1,000,000 × $0.77 + output tokens ÷ 1,000,000 × $3.08. Final charge is based on actual input and output tokens.",
+       "category": "Chat / LLM",
+       "url": "https://aiapi-pro.com/models/minimax-m4.html",
+       "multiplier": 1.0,
+       "platform_markup_pct": 0,
+       "display_source": "NovAI current billing configuration",
+       "reference_usage": [],
+       "cost_examples": [
+        {
+         "label": "1M input + 1M output tokens",
+         "estimated_cost_usd": 3.85,
+         "formula": "1,000,000 ÷ 1,000,000 × $0.77 + 1,000,000 ÷ 1,000,000 × $3.08"
+        }
+       ],
+       "cache_price": null,
+       "cache_supported": false,
+       "billing_type": "per_1m_tokens_io",
+       "billing_price_usd": 0.77,
+       "billing_price_display": "$0.77 input / $3.08 output",
+       "billing_unit": "per 1M tokens (input/output)",
+       "billing_formula": "input tokens ÷ 1,000,000 × $0.77 + output tokens ÷ 1,000,000 × $3.08",
+       "price_per_1m_input": 0.77,
+       "price_per_1m_output": 3.08,
+       "estimate_note": "Final charge is based on actual input and output tokens.",
+       "estimator": {
+        "kind": "none"
+       },
+       "normalized_unit": "per 1M tokens (input/output)"
+      },
+      {
        "id": "hy4-preview",
        "name": "Hunyuan Hy4 Preview",
        "provider": "Tencent",
@@ -5475,6 +5619,78 @@
        "billing_formula": "input tokens ÷ 1,000,000 × $1.25 + output tokens ÷ 1,000,000 × $4",
        "price_per_1m_input": 1.25,
        "price_per_1m_output": 4.0,
+       "estimate_note": "Final charge is based on actual input and output tokens.",
+       "estimator": {
+        "kind": "none"
+       },
+       "normalized_unit": "per 1M tokens (input/output)"
+      },
+      {
+       "id": "glm-5.4",
+       "name": "GLM-5.4",
+       "provider": "Zhipu AI",
+       "price_usd": 1.25,
+       "unit": "see model page",
+       "unit_source": "offers.description",
+       "price_note": "input tokens ÷ 1,000,000 × $1.25 + output tokens ÷ 1,000,000 × $4. Final charge is based on actual input and output tokens.",
+       "category": "Chat / LLM",
+       "url": "https://aiapi-pro.com/models/glm-5.4.html",
+       "multiplier": 1.0,
+       "platform_markup_pct": 0,
+       "display_source": "NovAI current billing configuration",
+       "reference_usage": [],
+       "cost_examples": [
+        {
+         "label": "1M input + 1M output tokens",
+         "estimated_cost_usd": 5.25,
+         "formula": "1,000,000 ÷ 1,000,000 × $1.25 + 1,000,000 ÷ 1,000,000 × $4"
+        }
+       ],
+       "cache_price": null,
+       "cache_supported": false,
+       "billing_type": "per_1m_tokens_io",
+       "billing_price_usd": 1.25,
+       "billing_price_display": "$1.25 input / $4 output",
+       "billing_unit": "per 1M tokens (input/output)",
+       "billing_formula": "input tokens ÷ 1,000,000 × $1.25 + output tokens ÷ 1,000,000 × $4",
+       "price_per_1m_input": 1.25,
+       "price_per_1m_output": 4.0,
+       "estimate_note": "Final charge is based on actual input and output tokens.",
+       "estimator": {
+        "kind": "none"
+       },
+       "normalized_unit": "per 1M tokens (input/output)"
+      },
+      {
+       "id": "qwen4-max",
+       "name": "Qwen4-Max",
+       "provider": "Alibaba",
+       "price_usd": 1.425,
+       "unit": "see model page",
+       "unit_source": "offers.description",
+       "price_note": "input tokens ÷ 1,000,000 × $1.425 + output tokens ÷ 1,000,000 × $4.275. Final charge is based on actual input and output tokens.",
+       "category": "Chat / LLM",
+       "url": "https://aiapi-pro.com/models/qwen4-max.html",
+       "multiplier": 1.0,
+       "platform_markup_pct": 0,
+       "display_source": "NovAI current billing configuration",
+       "reference_usage": [],
+       "cost_examples": [
+        {
+         "label": "1M input + 1M output tokens",
+         "estimated_cost_usd": 5.7,
+         "formula": "1,000,000 ÷ 1,000,000 × $1.425 + 1,000,000 ÷ 1,000,000 × $4.275"
+        }
+       ],
+       "cache_price": null,
+       "cache_supported": false,
+       "billing_type": "per_1m_tokens_io",
+       "billing_price_usd": 1.425,
+       "billing_price_display": "$1.425 input / $4.275 output",
+       "billing_unit": "per 1M tokens (input/output)",
+       "billing_formula": "input tokens ÷ 1,000,000 × $1.425 + output tokens ÷ 1,000,000 × $4.275",
+       "price_per_1m_input": 1.425,
+       "price_per_1m_output": 4.275,
        "estimate_note": "Final charge is based on actual input and output tokens.",
        "estimator": {
         "kind": "none"

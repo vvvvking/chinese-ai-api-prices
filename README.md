@@ -50,7 +50,7 @@ Maintained by the NovAI team as a public, auto-updating reference. Prices are pu
 
 _Auto-generated from the live feed at <https://aiapi-pro.com/china-ai-leaderboard.json> — do not edit by hand._
 
-**Generated:** 2026-12-03 19:00 UTC  
+**Generated:** 2026-12-04 19:00 UTC  
 **Platform fee:** 0% (multiplier 1.0)  
 **Free models:** CogVideoX-Flash, CogView3-Flash, GLM-4.1V-Thinking-Flash, GLM-4.6V-Flash, GLM-4.7-Flash  
 **Signup credit:** $2  
@@ -72,7 +72,7 @@ _Auto-generated from the live feed at <https://aiapi-pro.com/china-ai-leaderboar
 | [GLM-4.6V API](https://aiapi-pro.com/models/glm-4.6v.html) | Zhipu AI | $0.3000 | per 1M tokens |
 | [GLM-5V-Turbo API](https://aiapi-pro.com/models/glm-5v-turbo.html) | Zhipu AI | $1.100 | per 1M tokens |
 
-### Chat / LLM — see model page (49 models)
+### Chat / LLM — see model page (52 models)
 
 | Model | Provider | Price | Unit |
 |---|---|---|---|
@@ -88,7 +88,7 @@ _Auto-generated from the live feed at <https://aiapi-pro.com/china-ai-leaderboar
 | [MiniMax-M3.1-Flash](https://aiapi-pro.com/models/minimax-m3.1-flash.html) | MiniMax | $0.1500 | see model page |
 | [Qwen3 Coder Flash](https://aiapi-pro.com/models/qwen3-coder-flash.html) | Alibaba Cloud | $0.1500 | see model page |
 | [Qwen3 Omni Flash](https://aiapi-pro.com/models/qwen3-omni-flash.html) | Alibaba Cloud | $0.1500 | see model page |
-| … | | | _+37 more in the JSON feed_ |
+| … | | | _+40 more in the JSON feed_ |
 
 ### Image — Free (1 models)
 
