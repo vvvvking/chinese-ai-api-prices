@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14 19:00 UTC",
+ "generated_at": "2026-12-15 19:00 UTC",
  "source": "https://aiapi-pro.com/models/ (Product JSON-LD); live IDs from /v1/models",
  "price_source": "Product.offers.price",
  "display_source": "NovAI current billing configuration",
@@ -2576,7 +2576,7 @@
     },
     {
      "id": "deepseek-v4.1-flash",
-     "name": "DeepSeek V4.1 Flash",
+     "name": "DeepSeek-V4.1-Flash-1214",
      "provider": "DeepSeek",
      "price_usd": 0.308,
      "unit": "see model page",
@@ -4691,7 +4691,7 @@
       },
       {
        "id": "deepseek-v4.1-flash",
-       "name": "DeepSeek V4.1 Flash",
+       "name": "DeepSeek-V4.1-Flash-1214",
        "provider": "DeepSeek",
        "price_usd": 0.308,
        "unit": "see model page",
@@ -7851,6 +7851,16 @@
        "label": "720p · 5 seconds",
        "estimated_cost_usd": 1.6,
        "formula": "5 seconds × $0.32"
+      },
+      {
+       "label": "1080p · 5 seconds",
+       "estimated_cost_usd": 3.95,
+       "formula": "5 seconds × $0.79"
+      },
+      {
+       "label": "4k · 5 seconds",
+       "estimated_cost_usd": 6.35,
+       "formula": "5 seconds × $1.27"
       }
      ],
      "cache_price": null,
@@ -7862,7 +7872,9 @@
      "billing_formula": "duration in seconds × the selected resolution rate",
      "price_per_second_by_resolution": {
       "480p": 0.14,
-      "720p": 0.32
+      "720p": 0.32,
+      "1080p": 0.79,
+      "4k": 1.27
      },
      "estimate_note": "Estimated from duration and resolution; final charge follows actual usage.",
      "estimator": {
@@ -7870,7 +7882,9 @@
       "default_duration": 5,
       "resolutions": [
        "480p",
-       "720p"
+       "720p",
+       "1080p",
+       "4k"
       ]
      },
      "normalized_unit": "per second"
@@ -8551,6 +8565,16 @@
          "label": "720p · 5 seconds",
          "estimated_cost_usd": 1.6,
          "formula": "5 seconds × $0.32"
+        },
+        {
+         "label": "1080p · 5 seconds",
+         "estimated_cost_usd": 3.95,
+         "formula": "5 seconds × $0.79"
+        },
+        {
+         "label": "4k · 5 seconds",
+         "estimated_cost_usd": 6.35,
+         "formula": "5 seconds × $1.27"
         }
        ],
        "cache_price": null,
@@ -8562,7 +8586,9 @@
        "billing_formula": "duration in seconds × the selected resolution rate",
        "price_per_second_by_resolution": {
         "480p": 0.14,
-        "720p": 0.32
+        "720p": 0.32,
+        "1080p": 0.79,
+        "4k": 1.27
        },
        "estimate_note": "Estimated from duration and resolution; final charge follows actual usage.",
        "estimator": {
@@ -8570,7 +8596,9 @@
         "default_duration": 5,
         "resolutions": [
          "480p",
-         "720p"
+         "720p",
+         "1080p",
+         "4k"
         ]
        },
        "normalized_unit": "per second"
