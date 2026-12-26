@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 19:00 UTC",
+ "generated_at": "2026-12-26 08:03 UTC",
  "source": "https://aiapi-pro.com/models/ (Product JSON-LD); live IDs from /v1/models",
  "price_source": "Product.offers.price",
  "display_source": "NovAI current billing configuration",
@@ -23,7 +23,7 @@
   "per image": 4,
   "per generation": 9,
   "per second": 3,
-  "see model page": 52
+  "see model page": 50
  },
  "categories": [
   {
@@ -1747,15 +1747,15 @@
      "normalized_unit": "Free"
     },
     {
-     "id": "minimax-text-01",
-     "name": "MiniMax Text-01 API",
-     "provider": "MiniMax",
-     "price_usd": 0.14,
+     "id": "deepseek-v4.1-flash",
+     "name": "DeepSeek-V4.1-Flash-1214",
+     "provider": "DeepSeek",
+     "price_usd": 0.1399,
      "unit": "per 1M tokens",
-     "unit_source": "offers.priceSpecification.referenceQuantity.unitText",
-     "price_note": "input tokens ÷ 1,000,000 × $0.14 + output tokens ÷ 1,000,000 × $1.1. Final charge is based on actual input and output tokens.",
+     "unit_source": "offers.description",
+     "price_note": "uncached input tokens ÷ 1,000,000 × $0.1399 + cached input tokens ÷ 1,000,000 × $0.0028 + output tokens ÷ 1,000,000 × $0.5594. Final charge is based on actual input and output tokens. Peak rates ($0.2797 input / $1.1189 output per 1M tokens, cache-hit input $0.0056) apply during peak hours. Peak hours: Beijing time (UTC+8), Monday-Friday 09:00-12:00 and 14:00-18:00, excluding Chinese public holidays; all other hours are billed at off-peak rates.",
      "category": "Chat / LLM",
-     "url": "https://aiapi-pro.com/models/minimax-text-01.html",
+     "url": "https://aiapi-pro.com/models/deepseek-v4.1-flash.html",
      "multiplier": 1.0,
      "platform_markup_pct": 0,
      "display_source": "NovAI current billing configuration",
@@ -1763,23 +1763,26 @@
      "cost_examples": [
       {
        "label": "1M input + 1M output tokens",
-       "estimated_cost_usd": 1.24,
-       "formula": "1,000,000 ÷ 1,000,000 × $0.14 + 1,000,000 ÷ 1,000,000 × $1.1"
+       "estimated_cost_usd": 0.6993,
+       "formula": "1,000,000 ÷ 1,000,000 × $0.1399 + 1,000,000 ÷ 1,000,000 × $0.5594"
       }
      ],
-     "cache_price": null,
-     "cache_supported": false,
+     "cache_price": 0.0028,
+     "cache_supported": true,
      "billing_type": "per_1m_tokens_io",
-     "billing_price_usd": 0.14,
-     "billing_price_display": "$0.14 input / $1.1 output",
+     "billing_price_usd": 0.1399,
+     "billing_price_display": "$0.1399 input / $0.5594 output",
      "billing_unit": "per 1M tokens (input/output)",
-     "billing_formula": "input tokens ÷ 1,000,000 × $0.14 + output tokens ÷ 1,000,000 × $1.1",
-     "price_per_1m_input": 0.14,
-     "price_per_1m_output": 1.1,
-     "estimate_note": "Final charge is based on actual input and output tokens.",
+     "billing_formula": "uncached input tokens ÷ 1,000,000 × $0.1399 + cached input tokens ÷ 1,000,000 × $0.0028 + output tokens ÷ 1,000,000 × $0.5594",
+     "price_per_1m_input": 0.1399,
+     "price_per_1m_output": 0.5594,
+     "estimate_note": "Final charge is based on actual input and output tokens. Peak rates ($0.2797 input / $1.1189 output per 1M tokens, cache-hit input $0.0056) apply during peak hours. Peak hours: Beijing time (UTC+8), Monday-Friday 09:00-12:00 and 14:00-18:00, excluding Chinese public holidays; all other hours are billed at off-peak rates.",
      "estimator": {
       "kind": "none"
      },
+     "peak_price_per_1m_input": 0.2797,
+     "peak_price_per_1m_output": 1.1189,
+     "peak_hours_note": "Peak hours: Beijing time (UTC+8), Monday-Friday 09:00-12:00 and 14:00-18:00, excluding Chinese public holidays; all other hours are billed at off-peak rates.",
      "normalized_unit": "per 1M tokens (input/output)"
     },
     {
@@ -2431,42 +2434,6 @@
      "normalized_unit": "per 1M tokens (input/output)"
     },
     {
-     "id": "minimax-m2.5",
-     "name": "MiniMax-M2.5",
-     "provider": "MiniMax",
-     "price_usd": 0.27,
-     "unit": "see model page",
-     "unit_source": "offers.description",
-     "price_note": "input tokens ÷ 1,000,000 × $0.27 + output tokens ÷ 1,000,000 × $1.08. Final charge is based on actual input and output tokens.",
-     "category": "Chat / LLM",
-     "url": "https://aiapi-pro.com/models/minimax-m2.5.html",
-     "multiplier": 1.0,
-     "platform_markup_pct": 0,
-     "display_source": "NovAI current billing configuration",
-     "reference_usage": [],
-     "cost_examples": [
-      {
-       "label": "1M input + 1M output tokens",
-       "estimated_cost_usd": 1.35,
-       "formula": "1,000,000 ÷ 1,000,000 × $0.27 + 1,000,000 ÷ 1,000,000 × $1.08"
-      }
-     ],
-     "cache_price": null,
-     "cache_supported": false,
-     "billing_type": "per_1m_tokens_io",
-     "billing_price_usd": 0.27,
-     "billing_price_display": "$0.27 input / $1.08 output",
-     "billing_unit": "per 1M tokens (input/output)",
-     "billing_formula": "input tokens ÷ 1,000,000 × $0.27 + output tokens ÷ 1,000,000 × $1.08",
-     "price_per_1m_input": 0.27,
-     "price_per_1m_output": 1.08,
-     "estimate_note": "Final charge is based on actual input and output tokens.",
-     "estimator": {
-      "kind": "none"
-     },
-     "normalized_unit": "per 1M tokens (input/output)"
-    },
-    {
      "id": "hy-mt2-pro",
      "name": "Hunyuan MT2 Pro",
      "provider": "Tencent Hunyuan",
@@ -2548,42 +2515,6 @@
      "price_note": "input tokens ÷ 1,000,000 × $0.308 + output tokens ÷ 1,000,000 × $1.231. Final charge is based on actual input and output tokens.",
      "category": "Chat / LLM",
      "url": "https://aiapi-pro.com/models/deepseek-v4-flash-vision.html",
-     "multiplier": 1.0,
-     "platform_markup_pct": 0,
-     "display_source": "NovAI current billing configuration",
-     "reference_usage": [],
-     "cost_examples": [
-      {
-       "label": "1M input + 1M output tokens",
-       "estimated_cost_usd": 1.539,
-       "formula": "1,000,000 ÷ 1,000,000 × $0.308 + 1,000,000 ÷ 1,000,000 × $1.231"
-      }
-     ],
-     "cache_price": null,
-     "cache_supported": false,
-     "billing_type": "per_1m_tokens_io",
-     "billing_price_usd": 0.308,
-     "billing_price_display": "$0.308 input / $1.231 output",
-     "billing_unit": "per 1M tokens (input/output)",
-     "billing_formula": "input tokens ÷ 1,000,000 × $0.308 + output tokens ÷ 1,000,000 × $1.231",
-     "price_per_1m_input": 0.308,
-     "price_per_1m_output": 1.231,
-     "estimate_note": "Final charge is based on actual input and output tokens.",
-     "estimator": {
-      "kind": "none"
-     },
-     "normalized_unit": "per 1M tokens (input/output)"
-    },
-    {
-     "id": "deepseek-v4.1-flash",
-     "name": "DeepSeek-V4.1-Flash-1214",
-     "provider": "DeepSeek",
-     "price_usd": 0.308,
-     "unit": "see model page",
-     "unit_source": "offers.description",
-     "price_note": "input tokens ÷ 1,000,000 × $0.308 + output tokens ÷ 1,000,000 × $1.231. Final charge is based on actual input and output tokens.",
-     "category": "Chat / LLM",
-     "url": "https://aiapi-pro.com/models/deepseek-v4.1-flash.html",
      "multiplier": 1.0,
      "platform_markup_pct": 0,
      "display_source": "NovAI current billing configuration",
@@ -3857,15 +3788,15 @@
      "unit": "per 1M tokens",
      "models": [
       {
-       "id": "minimax-text-01",
-       "name": "MiniMax Text-01 API",
-       "provider": "MiniMax",
-       "price_usd": 0.14,
+       "id": "deepseek-v4.1-flash",
+       "name": "DeepSeek-V4.1-Flash-1214",
+       "provider": "DeepSeek",
+       "price_usd": 0.1399,
        "unit": "per 1M tokens",
-       "unit_source": "offers.priceSpecification.referenceQuantity.unitText",
-       "price_note": "input tokens ÷ 1,000,000 × $0.14 + output tokens ÷ 1,000,000 × $1.1. Final charge is based on actual input and output tokens.",
+       "unit_source": "offers.description",
+       "price_note": "uncached input tokens ÷ 1,000,000 × $0.1399 + cached input tokens ÷ 1,000,000 × $0.0028 + output tokens ÷ 1,000,000 × $0.5594. Final charge is based on actual input and output tokens. Peak rates ($0.2797 input / $1.1189 output per 1M tokens, cache-hit input $0.0056) apply during peak hours. Peak hours: Beijing time (UTC+8), Monday-Friday 09:00-12:00 and 14:00-18:00, excluding Chinese public holidays; all other hours are billed at off-peak rates.",
        "category": "Chat / LLM",
-       "url": "https://aiapi-pro.com/models/minimax-text-01.html",
+       "url": "https://aiapi-pro.com/models/deepseek-v4.1-flash.html",
        "multiplier": 1.0,
        "platform_markup_pct": 0,
        "display_source": "NovAI current billing configuration",
@@ -3873,23 +3804,26 @@
        "cost_examples": [
         {
          "label": "1M input + 1M output tokens",
-         "estimated_cost_usd": 1.24,
-         "formula": "1,000,000 ÷ 1,000,000 × $0.14 + 1,000,000 ÷ 1,000,000 × $1.1"
+         "estimated_cost_usd": 0.6993,
+         "formula": "1,000,000 ÷ 1,000,000 × $0.1399 + 1,000,000 ÷ 1,000,000 × $0.5594"
         }
        ],
-       "cache_price": null,
-       "cache_supported": false,
+       "cache_price": 0.0028,
+       "cache_supported": true,
        "billing_type": "per_1m_tokens_io",
-       "billing_price_usd": 0.14,
-       "billing_price_display": "$0.14 input / $1.1 output",
+       "billing_price_usd": 0.1399,
+       "billing_price_display": "$0.1399 input / $0.5594 output",
        "billing_unit": "per 1M tokens (input/output)",
-       "billing_formula": "input tokens ÷ 1,000,000 × $0.14 + output tokens ÷ 1,000,000 × $1.1",
-       "price_per_1m_input": 0.14,
-       "price_per_1m_output": 1.1,
-       "estimate_note": "Final charge is based on actual input and output tokens.",
+       "billing_formula": "uncached input tokens ÷ 1,000,000 × $0.1399 + cached input tokens ÷ 1,000,000 × $0.0028 + output tokens ÷ 1,000,000 × $0.5594",
+       "price_per_1m_input": 0.1399,
+       "price_per_1m_output": 0.5594,
+       "estimate_note": "Final charge is based on actual input and output tokens. Peak rates ($0.2797 input / $1.1189 output per 1M tokens, cache-hit input $0.0056) apply during peak hours. Peak hours: Beijing time (UTC+8), Monday-Friday 09:00-12:00 and 14:00-18:00, excluding Chinese public holidays; all other hours are billed at off-peak rates.",
        "estimator": {
         "kind": "none"
        },
+       "peak_price_per_1m_input": 0.2797,
+       "peak_price_per_1m_output": 1.1189,
+       "peak_hours_note": "Peak hours: Beijing time (UTC+8), Monday-Friday 09:00-12:00 and 14:00-18:00, excluding Chinese public holidays; all other hours are billed at off-peak rates.",
        "normalized_unit": "per 1M tokens (input/output)"
       },
       {
@@ -4546,42 +4480,6 @@
        "normalized_unit": "per 1M tokens (input/output)"
       },
       {
-       "id": "minimax-m2.5",
-       "name": "MiniMax-M2.5",
-       "provider": "MiniMax",
-       "price_usd": 0.27,
-       "unit": "see model page",
-       "unit_source": "offers.description",
-       "price_note": "input tokens ÷ 1,000,000 × $0.27 + output tokens ÷ 1,000,000 × $1.08. Final charge is based on actual input and output tokens.",
-       "category": "Chat / LLM",
-       "url": "https://aiapi-pro.com/models/minimax-m2.5.html",
-       "multiplier": 1.0,
-       "platform_markup_pct": 0,
-       "display_source": "NovAI current billing configuration",
-       "reference_usage": [],
-       "cost_examples": [
-        {
-         "label": "1M input + 1M output tokens",
-         "estimated_cost_usd": 1.35,
-         "formula": "1,000,000 ÷ 1,000,000 × $0.27 + 1,000,000 ÷ 1,000,000 × $1.08"
-        }
-       ],
-       "cache_price": null,
-       "cache_supported": false,
-       "billing_type": "per_1m_tokens_io",
-       "billing_price_usd": 0.27,
-       "billing_price_display": "$0.27 input / $1.08 output",
-       "billing_unit": "per 1M tokens (input/output)",
-       "billing_formula": "input tokens ÷ 1,000,000 × $0.27 + output tokens ÷ 1,000,000 × $1.08",
-       "price_per_1m_input": 0.27,
-       "price_per_1m_output": 1.08,
-       "estimate_note": "Final charge is based on actual input and output tokens.",
-       "estimator": {
-        "kind": "none"
-       },
-       "normalized_unit": "per 1M tokens (input/output)"
-      },
-      {
        "id": "hy-mt2-pro",
        "name": "Hunyuan MT2 Pro",
        "provider": "Tencent Hunyuan",
@@ -4663,42 +4561,6 @@
        "price_note": "input tokens ÷ 1,000,000 × $0.308 + output tokens ÷ 1,000,000 × $1.231. Final charge is based on actual input and output tokens.",
        "category": "Chat / LLM",
        "url": "https://aiapi-pro.com/models/deepseek-v4-flash-vision.html",
-       "multiplier": 1.0,
-       "platform_markup_pct": 0,
-       "display_source": "NovAI current billing configuration",
-       "reference_usage": [],
-       "cost_examples": [
-        {
-         "label": "1M input + 1M output tokens",
-         "estimated_cost_usd": 1.539,
-         "formula": "1,000,000 ÷ 1,000,000 × $0.308 + 1,000,000 ÷ 1,000,000 × $1.231"
-        }
-       ],
-       "cache_price": null,
-       "cache_supported": false,
-       "billing_type": "per_1m_tokens_io",
-       "billing_price_usd": 0.308,
-       "billing_price_display": "$0.308 input / $1.231 output",
-       "billing_unit": "per 1M tokens (input/output)",
-       "billing_formula": "input tokens ÷ 1,000,000 × $0.308 + output tokens ÷ 1,000,000 × $1.231",
-       "price_per_1m_input": 0.308,
-       "price_per_1m_output": 1.231,
-       "estimate_note": "Final charge is based on actual input and output tokens.",
-       "estimator": {
-        "kind": "none"
-       },
-       "normalized_unit": "per 1M tokens (input/output)"
-      },
-      {
-       "id": "deepseek-v4.1-flash",
-       "name": "DeepSeek-V4.1-Flash-1214",
-       "provider": "DeepSeek",
-       "price_usd": 0.308,
-       "unit": "see model page",
-       "unit_source": "offers.description",
-       "price_note": "input tokens ÷ 1,000,000 × $0.308 + output tokens ÷ 1,000,000 × $1.231. Final charge is based on actual input and output tokens.",
-       "category": "Chat / LLM",
-       "url": "https://aiapi-pro.com/models/deepseek-v4.1-flash.html",
        "multiplier": 1.0,
        "platform_markup_pct": 0,
        "display_source": "NovAI current billing configuration",
