@@ -50,7 +50,7 @@ Maintained by the NovAI team as a public, auto-updating reference. Prices are pu
 
 _Auto-generated from the live feed at <https://aiapi-pro.com/china-ai-leaderboard.json> — do not edit by hand._
 
-**Generated:** 2026-12-30 19:00 UTC  
+**Generated:** 2027-01-01 02:09 UTC  
 **Platform fee:** 0% (multiplier 1.0)  
 **Free models:** CogVideoX-Flash, CogView3-Flash, GLM-4.1V-Thinking-Flash, GLM-4.6V-Flash, GLM-4.7-Flash  
 **Signup credit:** $2  
@@ -141,11 +141,13 @@ _Auto-generated from the live feed at <https://aiapi-pro.com/china-ai-leaderboar
 | [PixVerse C1 Video API](https://aiapi-pro.com/models/pixverse-video-c1.html) | PixVerse | $1.501 | per 1M tokens |
 | … | | | _+4 more in the JSON feed_ |
 
-### Video — per second (3 models)
+### Video — per second (5 models)
 
 | Model | Provider | Price | Unit |
 |---|---|---|---|
+| [HappyWan](https://aiapi-pro.com/models/happywan.html) | Alibaba Cloud | $0.0450 | per second |
 | [Seedance 2.0 Fast](https://aiapi-pro.com/models/doubao-seedance-2.0-fast.html) | ByteDance | $0.0555 | per second |
+| [HappyWan Prime](https://aiapi-pro.com/models/happywan-prime.html) | Alibaba Cloud | $0.0675 | per second |
 | [Seedance 2.0](https://aiapi-pro.com/models/doubao-seedance-2.0.html) | ByteDance | $0.0690 | per second |
 | [Seedance 2.5](https://aiapi-pro.com/models/doubao-seedance-2.5.html) | ByteDance | $0.1005 | per second |
 
